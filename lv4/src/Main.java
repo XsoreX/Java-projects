@@ -40,25 +40,7 @@ public class Main {
         System.out.print("Pretrazivanje po JMBAG-u: ");
         imenik.pronadjiStudentaPoJMBAG(input.nextInt());
 
-        try {
-            File file = new File("studenti.txt");
-            FileWriter writer = new FileWriter(file);
-
-            for(int i = 0; i < broj_studenata; i++){
-                writer.write("Ime: " + studenti[i].getIme() + "\n");
-                writer.write("Prezime: " + studenti[i].getPrezime() + "\n");
-                writer.write("Ocjena: " + studenti[i].getOcjena() + "\n");
-                writer.write("JMBAG: " + studenti[i].getJmbag() + "\n");
-                writer.write("\n");
-            }
-
-            writer.close();
-            System.out.println("Podaci su spremljeni u studenti.txt!");
-
-        } catch(IOException e) {
-            System.out.println("Greška kod zapisivanja u datoteku!");
-            e.printStackTrace();
-        }
         imenik.ispisStudenta();
+
         }
 }

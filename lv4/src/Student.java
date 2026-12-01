@@ -13,6 +13,8 @@ public class Student {
     public Student(){
     }
 
+    public int getBrojStudenata(){return brojStudenata;}
+
     public String getIme() {
         return ime;
     }
