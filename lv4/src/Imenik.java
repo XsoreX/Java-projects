@@ -1,6 +1,7 @@
 import java.util.Objects;
+import java.io.Serializable;
 
-public class Imenik {
+public class Imenik implements Serializable {
 
     private Student[] lista = new Student[0];
 

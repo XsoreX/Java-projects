@@ -40,7 +40,18 @@ public class Main {
         System.out.print("Pretrazivanje po JMBAG-u: ");
         imenik.pronadjiStudentaPoJMBAG(input.nextInt());
 
+
         imenik.ispisStudenta();
 
+        Zapis zapis = new Zapis("imenik.ser");
+
+        try{
+            zapis.spremi(imenik);
+            Imenik imenikIzFile = zapis.ucitaj();
+            imenikIzFile.ispisStudenta();
+        }catch (Exception e){
+            throw new RuntimeException(e);
         }
+
+    }
 }

@@ -1,11 +1,14 @@
+import java.io.Serializable;
 import java.util.*;
 
-public class Student {
+public class Student implements Serializable {
 
     private String ime;
     private String prezime;
     private int jmbag;
     private int ocjena;
+
+    private static long serialVersionUID = 1L;
 
 
     private static int brojStudenata=0;
