@@ -18,6 +18,10 @@ public class Main {
 
         for(int i =0;i< broj_studenata;i++){
             studenti[i] = new Student();
+            System.out.print("Unesite tip studenta: A(redovni)|B(izvanredni)");
+            String tipStudenta = input.next();
+            System.out.print("Odabir: " + tipStudenta);
+            while(!input.hasNext)
             System.out.print("Unesite ime studenta " + (i+1) + ": ");
             studenti[i].setIme(input.next());
             System.out.print("Unesite prezime studenta " + (i+1) + ": ");
@@ -37,8 +41,8 @@ public class Main {
         Imenik imenik = new Imenik(studenti);
         imenik.ispisStudenta();
 
-        System.out.print("Pretrazivanje po JMBAG-u: ");
-        imenik.pronadjiStudentaPoJMBAG(input.nextInt());
+        //System.out.print("Pretrazivanje po JMBAG-u: ");
+        //imenik.pronadjiStudentaPoJMBAG(input.nextInt());
 
 
         imenik.ispisStudenta();
@@ -53,5 +57,14 @@ public class Main {
             throw new RuntimeException(e);
         }
 
+
+
+
+
+
+
+
     }
+
+
 }
