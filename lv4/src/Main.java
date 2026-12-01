@@ -18,13 +18,13 @@ public class Main {
 
         for(int i =0;i< broj_studenata;i++){
             studenti[i] = new Student();
-            System.out.print("Unesite ime studenta " + (i+1) + ":");
+            System.out.print("Unesite ime studenta " + (i+1) + ": ");
             studenti[i].setIme(input.next());
-            System.out.print("Unesite prezime studenta " + (i+1) + ":");
+            System.out.print("Unesite prezime studenta " + (i+1) + ": ");
             studenti[i].setPrezime(input.next());
-            System.out.print("Unesite ocjenu studenta " + (i+1) + ":");
+            System.out.print("Unesite ocjenu studenta " + (i+1) + ": ");
             while(!input.hasNextInt()){
-                System.out.print("Unesite ocjenu studenata " + (i+1) + ":");
+                System.out.print("Unesite ocjenu studenata " + (i+1) + ": ");
                 input.next();
             }
             studenti[i].setOcjena(input.nextInt());
@@ -49,7 +49,7 @@ public class Main {
                 writer.write("Prezime: " + studenti[i].getPrezime() + "\n");
                 writer.write("Ocjena: " + studenti[i].getOcjena() + "\n");
                 writer.write("JMBAG: " + studenti[i].getJmbag() + "\n");
-                writer.write("--------------------\n");
+                writer.write("\n");
             }
 
             writer.close();
